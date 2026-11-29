@@ -26,22 +26,23 @@
   <img src="./analytics-toolkit.svg" alt="My Analytics Toolkit" width="100%" />
 </p>
 
+
 ### ✦ Beyond the Data
 
-**At the intersection of language, data and AI.**
-
-With a background in computational linguistics,
-multilingual NLP and AI model training, I bring a
-language-aware perspective to data analytics.
-My experience with language data curation and
-annotation has shaped my appreciation for data
-quality, human nuance and meaningful interpretation.
+<p align="left">
+  <img src="./beyond-the-data.svg"
+       alt="My professional background in computational linguistics, multilingual NLP and AI model training."
+       width="100%" />
+</p>
 
 ### ✦ Currently Exploring
 
-- **Text Mining & NLP** — Extracting structured insights from unstructured language data.
-- **Labour Market Analytics** — Exploring technical skill demand and employment trends.
-- **Interactive Data Visualisation** — Communicating complex information through intuitive dashboards.
+<p align="left">
+  <img src="./currently-exploring.svg"
+       alt="Current interests: Text Mining and NLP, Labour Market Analytics and Interactive Data Visualisation."
+       width="100%" />
+</p>
+
 
 ### ✦ Code Composition
 
