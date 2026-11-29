@@ -59,22 +59,17 @@
 
 
 
-### ✦ Let's Connect
 
-Open to conversations about data, language, AI
-and visual storytelling.
+<h3 align="center">✦ Let's Connect</h3>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/bettina-budai">
-    <img src="https://img.shields.io/badge/LinkedIn-16373D?style=flat-square&logo=linkedin&logoColor=56D4DD" alt="LinkedIn" />
-  </a>
-  <a href="mailto:budaibetti11@gmail.com">
-    <img src="https://img.shields.io/badge/Email-16373D?style=flat-square&logo=gmail&logoColor=56D4DD" alt="Email" />
-  </a>
+<p align="center">
+  Open to conversations about data, language, AI and visual storytelling.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/bettina-budai"><img src="https://img.shields.io/badge/LinkedIn-16373D?style=for-the-badge&logo=linkedin&logoColor=56D4DD" alt="LinkedIn" height="32" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:budaibetti11@gmail.com"><img src="https://img.shields.io/badge/Email-16373D?style=for-the-badge&logo=gmail&logoColor=56D4DD" alt="Email" height="32" /></a>
+</p>
 
-
----
-<p align="center"><i>⭐️ From <a href="https://github.com/budaibetti">budaibetti</a></i></p>
 
