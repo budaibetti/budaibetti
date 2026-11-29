@@ -8,50 +8,63 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=685&height=44&lines=I'm%20Betti;Data%20Analyst%20%7C%20Data%20Visualisation%20Specalist" alt="Typing headlines" />
 </p>
 
-### 🛠️ Tech Stack
 
+### ✦ My Analytics Toolkit
 
-### 🛠️ Tech Stack
-
-<table align="center" width="100%">
+<table>
   <tr>
-    <td align="center" width="50%">
-      <h4>🐍 Data & Statistical Analysis</h4>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-      <img src="https://img.shields.io/badge/SPSS-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="SPSS" />
-    </td>
-    <td align="center" width="50%">
-      <h4>🗄️ Data Querying</h4>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+    <td>🟢</td>
+    <td><b>Data & Statistical Analysis</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-163A28?style=flat-square&logo=python&logoColor=80D99A" alt="Python" />
+      <img src="https://img.shields.io/badge/R-163A28?style=flat-square&logo=r&logoColor=80D99A" alt="R" />
+      <img src="https://img.shields.io/badge/SPSS-163A28?style=flat-square&logo=ibm&logoColor=80D99A" alt="SPSS" />
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <h4>📊 Dashboarding Tools</h4>
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-      <img src="https://img.shields.io/badge/Displayr-6A1B9A?style=for-the-badge&logoColor=white" alt="Displayr" />
-    </td>
-    <td align="center">
-      <h4>🌐 Frontend Development</h4>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+    <td>🟢</td>
+    <td><b>Data Querying</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQL-163A28?style=flat-square&logoColor=80D99A" alt="SQL" />
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <h4>💻 Development Tools</h4>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+    <td>🔵</td>
+    <td><b>Dashboarding Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Power%20BI-16373D?style=flat-square&logo=powerbi&logoColor=56D4DD" alt="Power BI" />
+      <img src="https://img.shields.io/badge/Displayr-16373D?style=flat-square" alt="Displayr" />
     </td>
-    <td align="center">
-      <h4>🤝 Collaboration</h4>
-      <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-      <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence" />
+  </tr>
+  <tr>
+    <td>🔵</td>
+    <td><b>Frontend Development</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/JavaScript-16373D?style=flat-square&logo=javascript&logoColor=56D4DD" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/HTML5-16373D?style=flat-square&logo=html5&logoColor=56D4DD" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-16373D?style=flat-square&logo=css3&logoColor=56D4DD" alt="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td>⚪</td>
+    <td><b>Development Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/GitHub-30343B?style=flat-square&logo=github&logoColor=D1D5DB" alt="GitHub" />
+      <img src="https://img.shields.io/badge/VS%20Code-30343B?style=flat-square&logo=vscodium&logoColor=D1D5DB" alt="VS Code" />
+    </td>
+  </tr>
+  <tr>
+    <td>⚪</td>
+    <td><b>Collaboration</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Jira-30343B?style=flat-square&logo=jira&logoColor=D1D5DB" alt="Jira" />
+      <img src="https://img.shields.io/badge/Confluence-30343B?style=flat-square&logo=confluence&logoColor=D1D5DB" alt="Confluence" />
     </td>
   </tr>
 </table>
+
+<sub>🟢 Analytics &nbsp;·&nbsp; 🔵 Visualisation & Presentation &nbsp;·&nbsp; ⚪ Supporting Tools</sub>
+
 
   Check out my portfolio
 </p>
