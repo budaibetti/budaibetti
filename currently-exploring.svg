@@ -1,0 +1,75 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="192" viewBox="0 0 800 192">
+
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    .title {
+      font-size: 16px;
+      font-weight: 600;
+      fill: #24292F;
+    }
+
+    .description {
+      font-size: 14px;
+      fill: #57606A;
+    }
+
+    .number {
+      font-size: 12px;
+      fill: #8B949E;
+      text-anchor: end;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .title { fill: #E6EDF3; }
+      .description { fill: #8B949E; }
+    }
+  </style>
+
+  <!-- 01 / Text Mining & NLP -->
+  <rect x="10" y="10" width="4" height="40"
+        rx="2" fill="#2EA043"/>
+
+  <text x="30" y="25" class="title">
+    Text Mining &amp; NLP
+  </text>
+
+  <text x="30" y="45" class="description">
+    Extracting structured insights from unstructured language data.
+  </text>
+
+  <text x="780" y="25" class="number">01</text>
+
+  <!-- 02 / Labour Market Analytics -->
+  <rect x="10" y="74" width="4" height="40"
+        rx="2" fill="#2EA043"/>
+
+  <text x="30" y="89" class="title">
+    Labour Market Analytics
+  </text>
+
+  <text x="30" y="109" class="description">
+    Exploring technical skill demand and employment trends.
+  </text>
+
+  <text x="780" y="89" class="number">02</text>
+
+  <!-- 03 / Interactive Data Visualisation -->
+  <rect x="10" y="138" width="4" height="40"
+        rx="2" fill="#56D4DD"/>
+
+  <text x="30" y="153" class="title">
+    Interactive Data Visualisation
+  </text>
+
+  <text x="30" y="173" class="description">
+    Communicating complex information through intuitive dashboards.
+  </text>
+
+  <text x="780" y="153" class="number">03</text>
+
+</svg>
