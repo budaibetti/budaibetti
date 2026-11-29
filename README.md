@@ -1,7 +1,7 @@
 <p align="center">
-  <a href="https://github.com/budaibetti">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=1082&text=Hello!%20I'm%20glad%20you%20are%20here%20%F0%9F%98%8A" alt="Hello! I&#39;m glad you are here 😊" />
-  </a>
+  <img src="./header.svg"
+       alt="Betti | Data Analyst & Visualisation Specialist"
+       width="100%" />
 </p>
 
 <p align="center">
