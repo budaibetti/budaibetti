@@ -71,5 +71,9 @@
   &nbsp;&nbsp;
   <a href="mailto:budaibetti11@gmail.com"><img src="https://img.shields.io/badge/Email-16373D?style=for-the-badge&logo=gmail&logoColor=56D4DD" alt="Email" height="32" /></a>
 </p>
-
+<p align="center">
+  <img src="./footer.svg"
+       alt="Driven by curiosity. Guided by data. Inspired by language."
+       width="100%" />
+</p>
 
