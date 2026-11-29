@@ -11,59 +11,9 @@
 
 ### ✦ My Analytics Toolkit
 
-<table>
-  <tr>
-    <td>🟢</td>
-    <td><b>Data & Statistical Analysis</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-163A28?style=flat-square&logo=python&logoColor=80D99A" alt="Python" />
-      <img src="https://img.shields.io/badge/R-163A28?style=flat-square&logo=r&logoColor=80D99A" alt="R" />
-      <img src="https://img.shields.io/badge/SPSS-163A28?style=flat-square&logo=ibm&logoColor=80D99A" alt="SPSS" />
-    </td>
-  </tr>
-  <tr>
-    <td>🟢</td>
-    <td><b>Data Querying</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/SQL-163A28?style=flat-square&logoColor=80D99A" alt="SQL" />
-    </td>
-  </tr>
-  <tr>
-    <td>🔵</td>
-    <td><b>Dashboarding Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Power%20BI-16373D?style=flat-square&logo=powerbi&logoColor=56D4DD" alt="Power BI" />
-      <img src="https://img.shields.io/badge/Displayr-16373D?style=flat-square" alt="Displayr" />
-    </td>
-  </tr>
-  <tr>
-    <td>🔵</td>
-    <td><b>Frontend Development</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JavaScript-16373D?style=flat-square&logo=javascript&logoColor=56D4DD" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-16373D?style=flat-square&logo=html5&logoColor=56D4DD" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-16373D?style=flat-square&logo=css3&logoColor=56D4DD" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td>⚪</td>
-    <td><b>Development Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/GitHub-30343B?style=flat-square&logo=github&logoColor=D1D5DB" alt="GitHub" />
-      <img src="https://img.shields.io/badge/VS%20Code-30343B?style=flat-square&logo=vscodium&logoColor=D1D5DB" alt="VS Code" />
-    </td>
-  </tr>
-  <tr>
-    <td>⚪</td>
-    <td><b>Collaboration</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Jira-30343B?style=flat-square&logo=jira&logoColor=D1D5DB" alt="Jira" />
-      <img src="https://img.shields.io/badge/Confluence-30343B?style=flat-square&logo=confluence&logoColor=D1D5DB" alt="Confluence" />
-    </td>
-  </tr>
-</table>
-
-<sub>🟢 Analytics &nbsp;·&nbsp; 🔵 Visualisation & Presentation &nbsp;·&nbsp; ⚪ Supporting Tools</sub>
+<p align="left">
+  <img src="./analytics-toolkit.svg" alt="My Analytics Toolkit" width="100%" />
+</p>
 
 
   Check out my portfolio
