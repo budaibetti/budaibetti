@@ -1,0 +1,31 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="85" viewBox="0 0 800 85">
+
+  <defs>
+    <linearGradient id="divider"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2EA043" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#2EA043"/>
+      <stop offset="65%" stop-color="#56D4DD"/>
+      <stop offset="100%" stop-color="#56D4DD" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Gradient divider -->
+  <rect x="80" y="20"
+        width="640" height="2"
+        rx="1" fill="url(#divider)"/>
+
+  <!-- Personal signature -->
+  <text x="400" y="53"
+        text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="14"
+        font-style="italic"
+        fill="#8B949E">
+    Driven by curiosity. Guided by data. Inspired by language.
+  </text>
+
+</svg>
