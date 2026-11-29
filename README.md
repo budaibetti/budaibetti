@@ -4,14 +4,6 @@
        width="100%" />
 </p>
 
-### ✦ My Analytics Toolkit
-
-<p align="left">
-  <img src="./analytics-toolkit.svg" alt="My Analytics Toolkit" width="100%" />
-</p>
-
-
- 
 ### ✦ Featured Projects
 
 <sub>A growing collection of data-driven explorations.</sub>
@@ -27,6 +19,13 @@
 <p align="center">
   <sub><i>Always exploring. More projects to come.</i></sub>
 </p>
+
+### ✦ My Analytics Toolkit
+
+<p align="left">
+  <img src="./analytics-toolkit.svg" alt="My Analytics Toolkit" width="100%" />
+</p>
+
 
 ### 🔗 Connect With Me
 
