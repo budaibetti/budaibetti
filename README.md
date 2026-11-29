@@ -49,11 +49,13 @@
 <sub>Programming language distribution across repositories.</sub>
 
 <p align="left">
-  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=budaibetti&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=8B949E&title_color=2EA043&icon_color=56D4DD&card_width=500&langs_count=8&disable_animations=true"
-       alt="Programming language distribution" />
+  <img
+    src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=budaibetti&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=8B949E&title_color=2EA043&icon_color=56D4DD&card_width=520&langs_count=8&disable_animations=true"
+    alt="Programming language distribution across repositories"
+  />
 </p>
 
-<sub>Repository language composition · Automatically updated</sub>
+<sub><i>Repository language composition · automatically updated</i></sub>
 
 
 
