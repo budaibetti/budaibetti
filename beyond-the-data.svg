@@ -1,0 +1,70 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="180" viewBox="0 0 800 180">
+
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    .headline {
+      font-size: 17px;
+      font-weight: 600;
+      fill: #16858D;
+    }
+
+    .description {
+      font-size: 15px;
+      fill: #57606A;
+    }
+
+    .tag {
+      font-size: 12px;
+      font-weight: 500;
+      text-anchor: middle;
+      fill: #80D99A;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .headline { fill: #56D4DD; }
+      .description { fill: #B1BAC4; }
+    }
+  </style>
+
+  <!-- Vertical accent -->
+  <rect x="10" y="12" width="4" height="156"
+        rx="2" fill="#2EA043"/>
+
+  <!-- Headline -->
+  <text x="30" y="29" class="headline">
+    At the intersection of language, data and AI.
+  </text>
+
+  <!-- Professional background -->
+  <text x="30" y="57" class="description">
+    <tspan x="30" dy="0">With a background in computational linguistics, multilingual NLP and AI model</tspan>
+    <tspan x="30" dy="22">training, I bring a language-aware perspective to data analytics. My experience</tspan>
+    <tspan x="30" dy="22">with language data curation and annotation has shaped my appreciation for</tspan>
+    <tspan x="30" dy="22">data quality, human nuance and meaningful interpretation.</tspan>
+  </text>
+
+  <!-- Expertise badges -->
+  <rect x="30" y="142" width="174" height="26"
+        rx="5" fill="#163A28"/>
+  <text x="117" y="159" class="tag">
+    Computational Linguistics
+  </text>
+
+  <rect x="212" y="142" width="120" height="26"
+        rx="5" fill="#163A28"/>
+  <text x="272" y="159" class="tag">
+    Multilingual NLP
+  </text>
+
+  <rect x="340" y="142" width="120" height="26"
+        rx="5" fill="#163A28"/>
+  <text x="400" y="159" class="tag">
+    AI Model Training
+  </text>
+
+</svg>
