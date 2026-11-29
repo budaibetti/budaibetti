@@ -11,8 +11,23 @@
 </p>
 
 
-  Check out my portfolio
+ 
+### ✦ Featured Projects
+
+<sub>A growing collection of data-driven explorations.</sub>
+
+<br>
+
+<a href="https://github.com/budaibetti/linkedin-job-market-nlp">
+  <img src="./featured-project.svg"
+       alt="European Data Job Market Analytics – NLP-based technical skill demand analysis across Spain, Italy and Hungary. Project in progress."
+       width="100%" />
+</a>
+
+<p align="center">
+  <sub><i>Always exploring. More projects to come.</i></sub>
 </p>
+
 ### 🔗 Connect With Me
 
 <p align="left">
