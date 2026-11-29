@@ -1,1 +1,100 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340">
+
+  <style>
+    .category {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      fill: #8B949E;
+    }
+    .tool {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+    .legend {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 12px;
+      fill: #8B949E;
+    }
+  </style>
+
+  <!-- Data & Statistical Analysis -->
+  <rect x="10" y="15" width="4" height="30" rx="2" fill="#2EA043"/>
+  <text x="30" y="35" class="category">Data &amp; Statistical Analysis</text>
+
+  <rect x="370" y="15" width="85" height="30" rx="5" fill="#163A28"/>
+  <text x="412.5" y="35" class="tool" fill="#80D99A">Python</text>
+
+  <rect x="463" y="15" width="45" height="30" rx="5" fill="#163A28"/>
+  <text x="485.5" y="35" class="tool" fill="#80D99A">R</text>
+
+  <rect x="516" y="15" width="75" height="30" rx="5" fill="#163A28"/>
+  <text x="553.5" y="35" class="tool" fill="#80D99A">SPSS</text>
+
+  <!-- Data Querying -->
+  <rect x="10" y="63" width="4" height="30" rx="2" fill="#2EA043"/>
+  <text x="30" y="83" class="category">Data Querying</text>
+
+  <rect x="370" y="63" width="65" height="30" rx="5" fill="#163A28"/>
+  <text x="402.5" y="83" class="tool" fill="#80D99A">SQL</text>
+
+  <!-- Dashboarding Tools -->
+  <rect x="10" y="111" width="4" height="30" rx="2" fill="#56D4DD"/>
+  <text x="30" y="131" class="category">Dashboarding Tools</text>
+
+  <rect x="370" y="111" width="90" height="30" rx="5" fill="#16373D"/>
+  <text x="415" y="131" class="tool" fill="#56D4DD">Power BI</text>
+
+  <rect x="468" y="111" width="90" height="30" rx="5" fill="#16373D"/>
+  <text x="513" y="131" class="tool" fill="#56D4DD">Displayr</text>
+
+  <!-- Frontend Development -->
+  <rect x="10" y="159" width="4" height="30" rx="2" fill="#56D4DD"/>
+  <text x="30" y="179" class="category">Frontend Development</text>
+
+  <rect x="370" y="159" width="105" height="30" rx="5" fill="#16373D"/>
+  <text x="422.5" y="179" class="tool" fill="#56D4DD">JavaScript</text>
+
+  <rect x="483" y="159" width="75" height="30" rx="5" fill="#16373D"/>
+  <text x="520.5" y="179" class="tool" fill="#56D4DD">HTML5</text>
+
+  <rect x="566" y="159" width="65" height="30" rx="5" fill="#16373D"/>
+  <text x="598.5" y="179" class="tool" fill="#56D4DD">CSS3</text>
+
+  <!-- Development Tools -->
+  <rect x="10" y="207" width="4" height="30" rx="2" fill="#9CA3AF"/>
+  <text x="30" y="227" class="category">Development Tools</text>
+
+  <rect x="370" y="207" width="85" height="30" rx="5" fill="#30343B"/>
+  <text x="412.5" y="227" class="tool" fill="#D1D5DB">GitHub</text>
+
+  <rect x="463" y="207" width="90" height="30" rx="5" fill="#30343B"/>
+  <text x="508" y="227" class="tool" fill="#D1D5DB">VS Code</text>
+
+  <!-- Collaboration -->
+  <rect x="10" y="255" width="4" height="30" rx="2" fill="#9CA3AF"/>
+  <text x="30" y="275" class="category">Collaboration</text>
+
+  <rect x="370" y="255" width="60" height="30" rx="5" fill="#30343B"/>
+  <text x="400" y="275" class="tool" fill="#D1D5DB">Jira</text>
+
+  <rect x="438" y="255" width="105" height="30" rx="5" fill="#30343B"/>
+  <text x="490.5" y="275" class="tool" fill="#D1D5DB">Confluence</text>
+
+  <!-- Legend -->
+  <line x1="10" y1="305" x2="790" y2="305" stroke="#30363D" stroke-width="1"/>
+
+  <circle cx="100" cy="325" r="4" fill="#2EA043"/>
+  <text x="112" y="329" class="legend">Analytics</text>
+
+  <circle cx="270" cy="325" r="4" fill="#56D4DD"/>
+  <text x="282" y="329" class="legend">Visualisation &amp; Presentation</text>
+
+  <circle cx="550" cy="325" r="4" fill="#9CA3AF"/>
+  <text x="562" y="329" class="legend">Supporting Tools</text>
+
+</svg>
+
